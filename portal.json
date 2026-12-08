@@ -5,8 +5,8 @@
   "job": "New Dwelling, Plot 1 Rivendell Park, Douglas",
   "number_prefix": "ES26-084",
   "status": "QUOTATION",
-  "revision": "Q01",
-  "model_title": "ES26-084 New Dwelling, Plot 1 Rivendell Park, Douglas - Quotation Q01"
+  "revision": "Q02",
+  "model_title": "ES26-084 New Dwelling, Plot 1 Rivendell Park, Douglas - Quotation Q02"
  },
  "default_view": "stage-5",
  "views": [
@@ -15,7 +15,7 @@
    "kind": "stage",
    "n": 1,
    "title": "Pool tank",
-   "desc": "ICF pool tank in Nudura 10in Standard (3 courses, 3.9 x 9.8 m inside, ~1.5 m deep - assumed) on a 300 RC base (indicative - pool specialist / engineer).",
+   "desc": "ICF pool tank in Nudura 10in Standard (3 courses, 1.37 m, 3.9 x 9.8 m inside - depth by the pool specialist) on a 300 RC base (indicative - pool specialist / engineer).",
    "focus": false
   },
   {
@@ -23,7 +23,7 @@
    "kind": "stage",
    "n": 2,
    "title": "Basement",
-   "desc": "Basement raft (BS 8102 Type B, indicative) and the 10in Standard basement walls, 8 courses to the ground floor, cores on the same centre lines as the house above; garage door, pool windows, laundry door; TLSTF basement partitions.",
+   "desc": "Basement raft (BS 8102 Type B, indicative) and the 10in Standard basement walls, 7 courses to the ground floor (FFL -2,975), cores on the same centre lines as the house above; garage door, pool windows, laundry door; TLSTF basement partitions.",
    "focus": false
   },
   {
@@ -103,26 +103,26 @@
   {
    "n": 1,
    "title": "Pool tank",
-   "desc": "ICF pool tank in Nudura 10in Standard (3 courses, 3.9 x 9.8 m inside, ~1.5 m deep - assumed) on a 300 RC base (indicative - pool specialist / engineer).",
+   "desc": "ICF pool tank in Nudura 10in Standard (3 courses, 1.37 m, 3.9 x 9.8 m inside - depth by the pool specialist) on a 300 RC base (indicative - pool specialist / engineer).",
    "files": [
     {
      "glb": "stage-1.glb",
      "part": null,
      "label": null,
-     "bytes": 275880
+     "bytes": 275688
     }
    ]
   },
   {
    "n": 2,
    "title": "Basement",
-   "desc": "Basement raft (BS 8102 Type B, indicative) and the 10in Standard basement walls, 8 courses to the ground floor, cores on the same centre lines as the house above; garage door, pool windows, laundry door; TLSTF basement partitions.",
+   "desc": "Basement raft (BS 8102 Type B, indicative) and the 10in Standard basement walls, 7 courses to the ground floor (FFL -2,975), cores on the same centre lines as the house above; garage door, pool windows, laundry door; TLSTF basement partitions.",
    "files": [
     {
      "glb": "stage-2.glb",
      "part": null,
      "label": null,
-     "bytes": 1172312
+     "bytes": 1033332
     }
    ]
   },
@@ -148,7 +148,7 @@
      "glb": "stage-4.glb",
      "part": null,
      "label": null,
-     "bytes": 1183120
+     "bytes": 1176596
     }
    ]
   },
@@ -161,7 +161,7 @@
      "glb": "stage-5.glb",
      "part": null,
      "label": null,
-     "bytes": 116064
+     "bytes": 116068
     }
    ]
   }
@@ -170,10 +170,10 @@
   {
    "id": "quote",
    "title": "Quotation",
-   "note": "The Nudura proposal Rev B (NET GBP 29,139.75: materials, pre-cut, alignment hire, haulage 2 artics), the BOQ package, the artic load plans and the pallet stack sheets.",
+   "note": "The Nudura proposal Rev C (NET GBP 27,767.28: materials, pre-cut, alignment hire 4 weeks, haulage 2 artics), the BOQ package, the artic load plans, the pallet stack sheets and the PSA order forms with and without pre-cut.",
    "zip": {
     "file": "downloads/ES26-084 Quotation.zip",
-    "bytes": 1134039,
+    "bytes": 1151497,
     "count": 4
    },
    "docs": [
@@ -183,29 +183,29 @@
      "file": "docs/quote/ES26-084-LP-01 Artic load plans - 2 loads in 2 deliveries.pdf",
      "pages": 2,
      "thumb": "thumbs/ES26-084-LP-01.png",
-     "bytes": 34208,
+     "bytes": 34226,
      "number": "ES26-084-LP-01",
      "view": "stage-5",
      "view_opts": {}
     },
     {
      "id": "ES26-084-PR-01",
-     "title": "Quotation Rev B - Nudura ICF supply",
-     "file": "docs/quote/ES26-084-PR-01 Quotation Rev B - Nudura ICF supply.pdf",
-     "pages": 4,
+     "title": "Quotation Rev C - Nudura ICF supply",
+     "file": "docs/quote/ES26-084-PR-01 Quotation Rev C - Nudura ICF supply.pdf",
+     "pages": 5,
      "thumb": "thumbs/ES26-084-PR-01.png",
-     "bytes": 374773,
+     "bytes": 405962,
      "number": "ES26-084-PR-01",
      "view": "stage-5",
      "view_opts": {}
     },
     {
      "id": "ES26-084-PS-01",
-     "title": "Pallet stack sheets - 20 pallets",
-     "file": "docs/quote/ES26-084-PS-01 Pallet stack sheets - 20 pallets.pdf",
-     "pages": 20,
+     "title": "Pallet stack sheets - 19 pallets",
+     "file": "docs/quote/ES26-084-PS-01 Pallet stack sheets - 19 pallets.pdf",
+     "pages": 19,
      "thumb": "thumbs/ES26-084-PS-01.png",
-     "bytes": 283097,
+     "bytes": 264429,
      "number": "ES26-084-PS-01",
      "view": "stage-5",
      "view_opts": {}
@@ -216,7 +216,7 @@
      "file": "docs/quote/ES26-084-XI-01 BOQ package - ICF, programme and finishes.pdf",
      "pages": 35,
      "thumb": "thumbs/ES26-084-XI-01.png",
-     "bytes": 1346782,
+     "bytes": 1356053,
      "number": "ES26-084-XI-01",
      "view": "stage-5",
      "view_opts": {}
@@ -226,6 +226,14 @@
     {
      "file": "downloads/ES26-084 BOQ Package.xlsx",
      "title": "BOQ package (Excel - ICF bill, programme and finishes bills) (0.4 MB)"
+    },
+    {
+     "file": "downloads/ES26-084 - Plot 1 Rivendell Park, Douglas - Estimate PSA (Master Programme Order).xlsx",
+     "title": "PSA - with pre-cut (Master Programme Order, Excel) (0.0 MB)"
+    },
+    {
+     "file": "downloads/ES26-084 - Plot 1 Rivendell Park, Douglas - Estimate PSA (Master Programme Order) - without pre-cut.xlsx",
+     "title": "PSA - without pre-cut (forms cut on site, 10% waste on straights; Excel) (0.0 MB)"
     }
    ]
   },
@@ -235,7 +243,7 @@
    "note": "ICF general arrangements (pool tank, basement, footing, ground floor), elevations and a section.",
    "zip": {
     "file": "downloads/ES26-084 ICF drawings.zip",
-    "bytes": 438627,
+    "bytes": 440366,
     "count": 7
    },
    "docs": [
@@ -245,7 +253,7 @@
      "file": "docs/icf/ES26-084-GA-01 Pool Tank ICF General Arrangement.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-GA-01.png",
-     "bytes": 54954,
+     "bytes": 54799,
      "number": "ES26-084-GA-01",
      "view": "stage-1",
      "view_opts": {}
@@ -256,7 +264,7 @@
      "file": "docs/icf/ES26-084-GA-02 Basement ICF General Arrangement.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-GA-02.png",
-     "bytes": 58093,
+     "bytes": 58356,
      "number": "ES26-084-GA-02",
      "view": "stage-2",
      "view_opts": {}
@@ -267,7 +275,7 @@
      "file": "docs/icf/ES26-084-GA-03 Footing ICF General Arrangement.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-GA-03.png",
-     "bytes": 53892,
+     "bytes": 54621,
      "number": "ES26-084-GA-03",
      "view": "stage-3",
      "view_opts": {}
@@ -278,7 +286,7 @@
      "file": "docs/icf/ES26-084-GA-04 Ground Floor ICF General Arrangement.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-GA-04.png",
-     "bytes": 59324,
+     "bytes": 61592,
      "number": "ES26-084-GA-04",
      "view": "stage-4",
      "view_opts": {}
@@ -289,7 +297,7 @@
      "file": "docs/icf/ES26-084-EL-01 North and South Elevations.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-EL-01.png",
-     "bytes": 113248,
+     "bytes": 112302,
      "number": "ES26-084-EL-01",
      "view": "elev-N",
      "view_opts": {}
@@ -300,7 +308,7 @@
      "file": "docs/icf/ES26-084-EL-02 East and West Elevations.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-EL-02.png",
-     "bytes": 140705,
+     "bytes": 140498,
      "number": "ES26-084-EL-02",
      "view": "elev-E",
      "view_opts": {}
@@ -311,7 +319,7 @@
      "file": "docs/icf/ES26-084-SE-01 Section A-A.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-SE-01.png",
-     "bytes": 67215,
+     "bytes": 66820,
      "number": "ES26-084-SE-01",
      "view": "stage-5",
      "view_opts": {}
@@ -324,7 +332,7 @@
    "note": "The vaulted roof structure and the TLSTF timber partitions (coordination only).",
    "zip": {
     "file": "downloads/ES26-084 Roof and partitions.zip",
-    "bytes": 162270,
+    "bytes": 162392,
     "count": 3
    },
    "docs": [
@@ -334,7 +342,7 @@
      "file": "docs/timber/ES26-084-RF-01 Vaulted Roof Structure.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-RF-01.png",
-     "bytes": 67664,
+     "bytes": 67718,
      "number": "ES26-084-RF-01",
      "view": "stage-5",
      "view_opts": {}
@@ -345,7 +353,7 @@
      "file": "docs/timber/ES26-084-TF-01 Basement Timber Partitions.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-TF-01.png",
-     "bytes": 63262,
+     "bytes": 63304,
      "number": "ES26-084-TF-01",
      "view": "stage-2",
      "view_opts": {}
@@ -356,7 +364,7 @@
      "file": "docs/timber/ES26-084-TF-02 Ground Floor Timber Partitions.pdf",
      "pages": 1,
      "thumb": "thumbs/ES26-084-TF-02.png",
-     "bytes": 71524,
+     "bytes": 71601,
      "number": "ES26-084-TF-02",
      "view": "stage-4",
      "view_opts": {}
@@ -381,9 +389,9 @@
   }
  ],
  "download_all": {
-  "file": "downloads/ES26-084 New Dwelling, Plot 1 Rivendell Park, Douglas - Quotation Q01.zip",
-  "bytes": 1894808,
-  "count": 15,
+  "file": "downloads/ES26-084 New Dwelling, Plot 1 Rivendell Park, Douglas - Quotation Q02.zip",
+  "bytes": 1928867,
+  "count": 17,
   "title": "Download everything"
  }
 }

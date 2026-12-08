@@ -1,30 +1,30 @@
 {
  "job": "New Dwelling, Plot 1 Rivendell Park, Douglas",
- "revision": "Q01",
+ "revision": "Q02",
  "stages": [
   {
    "n": 1,
    "title": "Pool tank",
-   "desc": "ICF pool tank in Nudura 10in Standard (3 courses, 3.9 x 9.8 m inside, ~1.5 m deep - assumed) on a 300 RC base (indicative - pool specialist / engineer).",
+   "desc": "ICF pool tank in Nudura 10in Standard (3 courses, 1.37 m, 3.9 x 9.8 m inside - depth by the pool specialist) on a 300 RC base (indicative - pool specialist / engineer).",
    "files": [
     {
      "glb": "stage-1.glb",
      "part": null,
      "label": null,
-     "bytes": 275880
+     "bytes": 275688
     }
    ]
   },
   {
    "n": 2,
    "title": "Basement",
-   "desc": "Basement raft (BS 8102 Type B, indicative) and the 10in Standard basement walls, 8 courses to the ground floor, cores on the same centre lines as the house above; garage door, pool windows, laundry door; TLSTF basement partitions.",
+   "desc": "Basement raft (BS 8102 Type B, indicative) and the 10in Standard basement walls, 7 courses to the ground floor (FFL -2,975), cores on the same centre lines as the house above; garage door, pool windows, laundry door; TLSTF basement partitions.",
    "files": [
     {
      "glb": "stage-2.glb",
      "part": null,
      "label": null,
-     "bytes": 1172312
+     "bytes": 1033332
     }
    ]
   },
@@ -50,7 +50,7 @@
      "glb": "stage-4.glb",
      "part": null,
      "label": null,
-     "bytes": 1183120
+     "bytes": 1176596
     }
    ]
   },
@@ -63,7 +63,7 @@
      "glb": "stage-5.glb",
      "part": null,
      "label": null,
-     "bytes": 116064
+     "bytes": 116068
     }
    ]
   }
